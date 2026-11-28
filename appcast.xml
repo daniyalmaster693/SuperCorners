@@ -3,13 +3,13 @@
   <channel>
     <title>SuperCorners Updates</title>
     <item>
-      <title>Version 2.0.2</title>
-      <sparkle:releaseNotesLink>https://github.com/daniyalmaster693/SuperCorners/releases/tag/2.0.2</sparkle:releaseNotesLink>
-      <pubDate>Sat, 10 Oct 2026 16:07:00 +0000</pubDate>
+      <title>Version 2.1.0</title>
+      <sparkle:releaseNotesLink>https://github.com/daniyalmaster693/SuperCorners/releases/tag/2.1.0</sparkle:releaseNotesLink>
+      <pubDate>Sat, 28 Nov 2026 14:57:00 +0000</pubDate>
       <enclosure
-        url="https://github.com/daniyalmaster693/SuperCorners/releases/download/2.0.2/SuperCorners.dmg"
-        sparkle:version="10"
-        sparkle:shortVersionString="2.0.2"
+        url="https://github.com/daniyalmaster693/SuperCorners/releases/download/2.1.0/SuperCorners.dmg"
+        sparkle:version="11"
+        sparkle:shortVersionString="2.1.0"
         length="12345678"
         type="application/octet-stream"/>
     </item>
