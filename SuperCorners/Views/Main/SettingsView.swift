@@ -235,7 +235,7 @@ struct SettingsView: View {
                             .padding(.leading, 25)
                             .padding(.bottom, 10)
 
-                        Slider(value: self.$delayTimer, in: 0 ... 5.0, step: 0.1)
+                        Slider(value: self.$delayTimer, in: 0 ... 3.0, step: 0.1)
                     }
                 }
             }
