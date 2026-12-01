@@ -61,7 +61,7 @@ struct SuperCornersApp: App {
     }
 
     var body: some Scene {
-        WindowGroup(id: "main") {
+        Window("SuperCorners", id: "main") {
             if #available(macOS 15.0, *) {
                 ContentView(selectedTab: $selectedTab)
                     .containerBackground(.thickMaterial, for: .window)
@@ -212,10 +212,9 @@ struct SuperCornersApp: App {
                     Divider()
 
                     Button("Preferences") {
-                        NSApp.setActivationPolicy(.regular)
-                        NSApp.activate(ignoringOtherApps: true)
-
                         selectedTab = .settings
+                        openWindow(id: "main")
+                        NSApp.activate(ignoringOtherApps: true)
                     }
                     .keyboardShortcut(",")
 
@@ -236,6 +235,7 @@ struct SuperCornersApp: App {
             CommandGroup(after: .appInfo) {
                 Button {
                     selectedTab = .settings
+                    openWindow(id: "main")
                 } label: {
                     Label("Preferences", systemImage: "gear")
                 }
