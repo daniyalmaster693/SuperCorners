@@ -84,7 +84,6 @@ final class VisualOverlayManager {
         hideTask?.cancel()
         hideTask = nil
 
-        // Called on every mouse move outside a zone; skip when already hidden.
         guard isShown else {
             return
         }
@@ -97,7 +96,6 @@ final class VisualOverlayManager {
             window?.animator().alphaValue = 0
         }, completionHandler: { [weak self] in
             Task { @MainActor in
-                // Remove the invisible window unless show() ran during the fade.
                 guard let self, !self.isShown else {
                     return
                 }

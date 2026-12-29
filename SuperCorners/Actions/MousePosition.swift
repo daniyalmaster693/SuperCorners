@@ -139,7 +139,6 @@ func getCornerMousePosition(actionSet: ActionSet) {
         }
     }
 
-    // Only hide when leaving a zone, not on every mouse move.
     guard lastCorner != nil else {
         return
     }
