@@ -33,6 +33,7 @@ func parseShortcutString(_ shortcut: String) -> (modifiers: [String], key: Strin
 
 var dynamicShortcuts: [KeyboardShortcuts.Name] = []
 
+@MainActor
 func disableAllShortcuts() {
     for shortcut in dynamicShortcuts {
         KeyboardShortcuts.disable(shortcut)

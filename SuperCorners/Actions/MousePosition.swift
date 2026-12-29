@@ -9,6 +9,7 @@ import SwiftUI
 
 private var lastCorner: CornerPosition.Corner?
 
+@MainActor
 func getCornerMousePosition(actionSet: ActionSet) {
     @AppStorage("delayTimer") var delayTimer = 0.0
     @AppStorage("cornerTriggerSensitivity") var cornerTriggerSensitivity = 5.0

@@ -71,6 +71,7 @@ func cornerActivation() {
     }
 }
 
+@MainActor
 private func setActivation(trigger: ActivationTrigger, modifierFlags: NSEvent.ModifierFlags) {
     guard let bundleID = NSWorkspace.shared
         .frontmostApplication?.bundleIdentifier

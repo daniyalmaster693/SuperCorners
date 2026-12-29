@@ -1,13 +1,13 @@
 {
-  "originHash" : "8d11ec23fd708567d5f8647f7ff2d300a42730ea7f25353703b64972977a5b0c",
+  "originHash" : "cd168eb1c981313ea6a49843c493da9a3da4ac9a3e5703bc8c749aa1fe546e65",
   "pins" : [
     {
       "identity" : "keyboardshortcuts",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sindresorhus/KeyboardShortcuts",
       "state" : {
-        "revision" : "1aef85578fdd4f9eaeeb8d53b7b4fc31bf08fe27",
-        "version" : "2.4.0"
+        "revision" : "772133d9dbe800fdac0473226822994c5c162c58",
+        "version" : "3.1.0"
       }
     },
     {
@@ -15,17 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/sindresorhus/LaunchAtLogin-Modern",
       "state" : {
-        "branch" : "main",
-        "revision" : "a04ec1c363be3627734f6dad757d82f5d4fa8fcc"
-      }
-    },
-    {
-      "identity" : "tourkit",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/rampatra/TourKit.git",
-      "state" : {
-        "branch" : "main",
-        "revision" : "4f2b109506650151d87cd5e84bb9fe2623938781"
+        "revision" : "a04ec1c363be3627734f6dad757d82f5d4fa8fcc",
+        "version" : "1.1.0"
       }
     }
   ],

@@ -8,6 +8,7 @@
 import AppKit
 import SwiftUI
 
+@MainActor
 func triggerCornerAction(
     for corner: CornerPosition.Corner,
     actionSet: ActionSet

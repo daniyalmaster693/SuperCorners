@@ -100,7 +100,7 @@ struct CornerAction: Identifiable {
     let category: ActionCategory
     let inputType: ActionInputType
     var inputPrompt: String? = nil
-    let perform: (_ input: String?) -> Void
+    let perform: @MainActor (_ input: String?) -> Void
 }
 
 let cornerActions: [CornerAction] = [
