@@ -14,6 +14,7 @@ final class VisualOverlayManager {
 
     private var window: NSWindow?
     private var hideTask: Task<Void, Never>?
+    private var isShown = false
 
     private init() {}
 
@@ -54,6 +55,7 @@ final class VisualOverlayManager {
             createWindow()
         }
 
+        isShown = true
         window?.setFrame(rect, display: true)
         window?.orderFrontRegardless()
 
@@ -82,11 +84,27 @@ final class VisualOverlayManager {
         hideTask?.cancel()
         hideTask = nil
 
-        NSAnimationContext.runAnimationGroup { context in
+        // Called on every mouse move outside a zone; skip when already hidden.
+        guard isShown else {
+            return
+        }
+
+        isShown = false
+
+        NSAnimationContext.runAnimationGroup({ context in
             context.duration = 0.3
             context.timingFunction = CAMediaTimingFunction(name: .easeInEaseOut)
             window?.animator().alphaValue = 0
-        }
+        }, completionHandler: { [weak self] in
+            Task { @MainActor in
+                // Remove the invisible window unless show() ran during the fade.
+                guard let self, !self.isShown else {
+                    return
+                }
+
+                self.window?.orderOut(nil)
+            }
+        })
     }
 }
 
