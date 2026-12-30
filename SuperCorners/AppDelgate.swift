@@ -11,6 +11,14 @@ import TourKit
 
 @MainActor
 class AppDelegate: NSObject, NSApplicationDelegate {
+    func applicationShouldTerminateAfterLastWindowClosed(
+        _ sender: NSApplication
+    ) -> Bool {
+        return false
+    }
+
+    // Walkthrough
+
     private let tour = TourKitWindowController()
 
     func applicationDidFinishLaunching(_ notification: Notification) {
